@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Night Lamp</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#000000">
+</head>
+
+<body>
+    <div id="lamp" class="lamp-container"></div>
+
+    <div id="start-screen" class="start-screen">
+        <div class="content">
+            <h1>Night Lamp</h1>
+            <p>For the best experience, please set your device brightness to <strong>MAXIMUM</strong>.</p>
+            <p><small>The app will prevent your screen from sleeping.</small></p>
+            <button id="start-btn">Turn On</button>
+        </div>
+    </div>
+
+    <div id="controls" class="controls">
+        <div class="control-group">
+            <button id="toggle-fullscreen" class="icon-btn" aria-label="Toggle Fullscreen">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                    <path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"
+                        fill="currentColor" />
+                </svg>
+            </button>
+            <button id="toggle-wakelock" class="icon-btn" aria-label="Toggle Wake Lock">
+                <!-- Sun/Wake Icon -->
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                    <path
+                        d="M6.76 4.84l-1.8-1.79-1.41 1.41 1.79 1.79 1.42-1.41zM4 10.5H1v2h3v-2zm9-9.95h-2V3.5h2V.55zm7.45 3.91l-1.41-1.41-1.79 1.79 1.41 1.41 1.79-1.79zm-3.21 13.7l1.79 1.8 1.41-1.41-1.8-1.79-1.4 1.4zM20 10.5v2h3v-2h-3zm-8-5c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6zm-1 16.95h2V19.5h-2v2.95zm-7.45-3.91l1.41 1.41 1.79-1.8-1.41-1.41-1.79 1.8z"
+                        fill="currentColor" />
+                </svg>
+            </button>
+        </div>
+
+        <div class="control-group">
+            <span class="label-text" style="margin-right: 10px;">Mode:</span>
+            <label class="toggle-switch">
+                <input type="checkbox" id="color-mode">
+                <span class="slider round"></span>
+                <span class="label-text">Warm</span>
+            </label>
+        </div>
+
+        <p class="hint">Tap anywhere to toggle controls. <br> Maximize your screen brightness manually.</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
